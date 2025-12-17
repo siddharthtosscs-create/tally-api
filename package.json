@@ -1,0 +1,26 @@
+{
+  "name": "tally-http-xml-api",
+  "version": "1.0.0",
+  "description": "Node.js Express API to integrate with Tally Prime HTTP XML Server for pushing vouchers and exporting data.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": [
+    "tally",
+    "tally-prime",
+    "xml",
+    "express",
+    "axios",
+    "integration"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.0",
+    "express": "^4.19.2",
+    "xml2js": "^0.6.2"
+  }
+}
+
+
